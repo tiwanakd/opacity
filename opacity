@@ -1,0 +1,6 @@
+set -e
+
+uuid=$(dconf read /org/gnome/Ptyxis/default-profile-uuid | tr -d "'")
+opacity_num=$1
+
+dconf write /org/gnome/Ptyxis/Profiles/$uuid/opacity $opacity_num
